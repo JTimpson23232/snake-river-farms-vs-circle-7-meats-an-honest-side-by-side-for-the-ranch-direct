@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jtimpson23232.github.io/snake-river-farms-vs-circle-7-meats-an-honest-side-by-side-for-the-ranch-direct/sitemap.xml
